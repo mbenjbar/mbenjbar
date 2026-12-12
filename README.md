@@ -79,7 +79,7 @@ REST APIs · WebSockets · Socket.IO · TypeORM · JWT · Swagger
 
 - **PharmD-PhD Research**  
   Computational proteomics, protein-protein interaction 
-  networks and Parkinson's disease.
+  networks.
 
 ## GitHub Activity
 
