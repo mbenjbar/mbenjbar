@@ -54,7 +54,7 @@ REST APIs · WebSockets · Socket.IO · TypeORM · JWT · Swagger
 ### Infrastructure & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,git,github,vscode"/>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,bash,wordpress,git,github,vscode"/>
 </p>
 
 ## Featured Projects
@@ -62,6 +62,7 @@ REST APIs · WebSockets · Socket.IO · TypeORM · JWT · Swagger
 | Project | Description | Technologies |
 |---------|-------------|--------------|
 | **DevUP** | Collaborative project management platform with real-time messaging, task management and notifications | NestJS, TypeScript, MySQL, Socket.IO, Docker |
+| **Inception** | Multi-container infrastructure with custom Docker images, reverse proxy, TLS, isolated networking and persistent storage | Docker, Docker Compose, Nginx, MariaDB, WordPress |
 | **Minishell** | Unix shell supporting command execution, pipes, redirections and signals | C, Unix System Calls |
 | **Push Swap** | Sorting algorithm optimization under constrained operations | C, Algorithms |
 | **Born2beroot** | Linux system administration, virtualization and security | Linux, Bash |
